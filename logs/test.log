@@ -1,0 +1,26 @@
+2025-12-01 22:43:13 INFO  utils.TestListener - Test Suite started
+2025-12-01 22:43:14 INFO  base.BaseClass - Starting browser and navigating to Facebook login page
+2025-12-01 22:43:26 INFO  utils.TestListener - Starting test: verifyInvalidLogin
+2025-12-01 22:43:26 INFO  testcases.LoginTest - Running test for: fake@test.com
+2025-12-01 22:43:39 ERROR testcases.LoginTest - Test threw exception: Error communicating with the remote browser. It may have died.
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1b77c21620e604e1e966ba9d916a99c9, findElement [value, using]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\NIPUNR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54303}, goog:processID: 5040, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54303/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1b77c21620e604e1e966ba9d916a99c9
+2025-12-01 22:43:39 WARN  utils.TestListener - Test skipped: verifyInvalidLogin
+2025-12-01 22:43:39 INFO  base.BaseClass - Closing browser
+2025-12-01 22:43:39 INFO  base.BaseClass - Starting browser and navigating to Facebook login page
+2025-12-01 22:43:43 INFO  utils.TestListener - Starting test: verifyInvalidLogin
+2025-12-01 22:43:43 INFO  testcases.LoginTest - Running test for: fake@test.com
+2025-12-01 22:43:48 ERROR testcases.LoginTest - Test threw exception: Error communicating with the remote browser. It may have died.
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d27649a72591ef26b5c610c658156995, findElement [value, using]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\NIPUNR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60251}, goog:processID: 9424, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60251/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d27649a72591ef26b5c610c658156995
+2025-12-01 22:43:48 ERROR utils.TestListener - Test failed: verifyInvalidLogin
+2025-12-01 22:43:48 ERROR utils.TestListener - Test failed: verifyInvalidLogin
+2025-12-01 22:43:49 INFO  utils.TestListener - Test Suite finished
